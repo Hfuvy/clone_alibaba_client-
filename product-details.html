@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nom du produit - EthnicGeneration</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.jpg" alt="EthnicGeneration Logo" class="logo-img">
+                    <span class="logo-text">Ethnic<span class="logo-highlight">Generation</span></span>
+                </a>
+                
+                <div class="search-bar">
+                    <div class="search-category">
+                        <select id="category-select">
+                            <option>Toutes catégories</option>
+                            <option>Électronique</option>
+                            <option>Vêtements</option>
+                            <option>Machinerie</option>
+                            <option>Matériaux de construction</option>
+                            <option>Produits chimiques</option>
+                            <option>Produits alimentaires</option>
+                        </select>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <input type="text" placeholder="Rechercher des produits, fournisseurs, catégories...">
+                    <button class="search-btn"><i class="fas fa-search"></i> Rechercher</button>
+                </div>
+                
+                <div class="nav-links">
+                    <div class="nav-item">
+                        <a href="#"><i class="fas fa-language"></i> FR</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="#"><i class="fas fa-question-circle"></i> Aide</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="login.html"><i class="fas fa-user"></i> Connexion</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="register.html" class="btn-register">S'inscrire</a>
+                    </div>
+                    <div class="nav-item cart-icon">
+                        <a href="cart.html"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Menu catégories -->
+            <div class="categories-menu">
+                <div class="container">
+                    <a href="products.html?category=electronics" class="category-link"><i class="fas fa-mobile-alt"></i> Électronique</a>
+                    <a href="products.html?category=clothing" class="category-link"><i class="fas fa-tshirt"></i> Vêtements & Textiles</a>
+                    <a href="products.html?category=machinery" class="category-link"><i class="fas fa-industry"></i> Machinerie</a>
+                    <a href="products.html?category=home" class="category-link"><i class="fas fa-home"></i> Maison & Jardin</a>
+                    <a href="products.html?category=automotive" class="category-link"><i class="fas fa-car"></i> Automobile</a>
+                    <a href="products.html?category=health" class="category-link"><i class="fas fa-heartbeat"></i> Santé & Beauté</a>
+                    <a href="products.html?category=food" class="category-link"><i class="fas fa-utensils"></i> Produits alimentaires</a>
+                    <a href="categories.html" class="category-link"><i class="fas fa-box"></i> Voir plus</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <h3>Menu</h3>
+            <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+            <a href="products.html"><i class="fas fa-box"></i> Produits</a>
+            <a href="suppliers.html"><i class="fas fa-industry"></i> Fournisseurs</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Catégories</a>
+            <a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a>
+            <a href="login.html"><i class="fas fa-user"></i> Connexion</a>
+            <a href="register.html"><i class="fas fa-user-plus"></i> Inscription</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Panier</a>
+        </div>
+    </div>
+
+    <!-- Contenu principal -->
+    <main class="main-content product-detail-page">
+        <div class="container">
+            <div class="product-detail">
+                <!-- Galerie produit -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smartphone Android" id="main-product-image">
+                    </div>
+                    <div class="thumbnail-images">
+                        <div class="thumbnail active" data-image="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Smartphone vue 1">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Smartphone vue 2">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.unsplash.com/photo-1583418007960-7765c93cc1e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1583418007960-7765c93cc1e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Smartphone vue 3">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Smartphone vue 4">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informations produit -->
+                <div class="product-info-detail">
+                    <h1 id="product-title">Smartphone Android 128GB - Écran 6.5"</h1>
+                    
+                    <div class="product-rating">
+                        <div class="rating-stars" id="product-rating">
+                            <!-- Étoiles générées par JS -->
+                        </div>
+                        <span class="rating-count" id="rating-count">4.5 (1,250 avis)</span>
+                    </div>
+                    
+                    <div class="product-price-detail" id="product-price">$199.99</div>
+                    
+                    <div class="product-meta-detail">
+                        <div class="meta-item">
+                            <span class="meta-label">Fournisseur</span>
+                            <span class="meta-value" id="product-supplier">TechGlobal Inc. <i class="fas fa-check-circle verified-icon"></i></span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Commandes</span>
+                            <span class="meta-value" id="product-orders">1,250+</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">En stock</span>
+                            <span class="meta-value stock-available">Disponible</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-description">
+                        <h3>Description</h3>
+                        <p id="product-description">Ce smartphone Android haut de gamme offre des performances exceptionnelles avec son processeur octa-core, 128GB de stockage et 8GB de RAM. L'écran AMOLED de 6.5 pouces offre des couleurs vibrantes et une excellente luminosité. La batterie de 5000mAh assure une autonomie d'une journée complète. Appareil photo triple capteur avec mode nuit et stabilisation optique.</p>
+                    </div>
+                    
+                    <div class="product-actions-detail">
+                        <div class="quantity-selector">
+                            <button class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                            <input type="text" class="quantity-input" value="1" readonly>
+                            <button class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <button class="btn-add-cart-detail" id="add-to-cart-btn">
+                            <i class="fas fa-cart-plus"></i> Ajouter au panier
+                        </button>
+                        <button class="btn-buy-now" id="buy-now-btn">
+                            <i class="fas fa-bolt"></i> Acheter maintenant
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Onglets produit -->
+            <div class="product-tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="specifications">Spécifications</button>
+                    <button class="tab-btn" data-tab="reviews">Avis clients</button>
+                    <button class="tab-btn" data-tab="shipping">Livraison</button>
+                    <button class="tab-btn" data-tab="supplier">Fournisseur</button>
+                </div>
+                
+                <div class="tab-content active" id="specifications">
+                    <table class="specifications-table">
+                        <tr>
+                            <td>Écran</td>
+                            <td>6.5 pouces AMOLED, 1080x2400 pixels</td>
+                        </tr>
+                        <tr>
+                            <td>Processeur</td>
+                            <td>Octa-core 2.8 GHz</td>
+                        </tr>
+                        <tr>
+                            <td>Mémoire</td>
+                            <td>8GB RAM, 128GB stockage (extension microSD)</td>
+                        </tr>
+                        <tr>
+                            <td>Appareil photo</td>
+                            <td>Triple capteur: 48MP + 12MP + 5MP, avant 32MP</td>
+                        </tr>
+                        <tr>
+                            <td>Batterie</td>
+                            <td>5000mAh, charge rapide 30W</td>
+                        </tr>
+                        <tr>
+                            <td>Système d'exploitation</td>
+                            <td>Android 13</td>
+                        </tr>
+                        <tr>
+                            <td>Connectivité</td>
+                            <td>5G, Wi-Fi 6, Bluetooth 5.2, NFC</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="tab-content" id="reviews">
+                    <div class="review-item">
+                        <div class="review-header">
+                            <span class="reviewer-name">Jean Martin</span>
+                            <span class="review-date">15 mars 2023</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>Excellent smartphone, très fluide et l'autonomie tient toute la journée. Je recommande !</p>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-header">
+                            <span class="reviewer-name">Marie Dubois</span>
+                            <span class="review-date">10 mars 2023</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p>Très bon rapport qualité-prix. L'appareil photo pourrait être meilleur en basse lumière.</p>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="shipping">
+                    <h3>Options de livraison</h3>
+                    <p>Livraison standard: 5-7 jours ouvrables - Gratuite</p>
+                    <p>Livraison express: 2-3 jours ouvrables - $15.99</p>
+                    <p>Livraison prioritaire: 1-2 jours ouvrables - $29.99</p>
+                </div>
+                
+                <div class="tab-content" id="supplier">
+                    <h3>À propos du fournisseur</h3>
+                    <p><strong>TechGlobal Inc.</strong> est un fournisseur vérifié avec plus de 10 ans d'expérience dans l'électronique. Note moyenne: 4.8/5 sur 5,000+ avis.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="logo">
+                            <img src="assets/images/logo.jpg" alt="EthnicGeneration Logo" class="logo-img">
+                            <span class="logo-text">Ethnic<span class="logo-highlight">Generation</span></span>
+                        </div>
+                        <p>Plateforme B2B leader pour le commerce mondial. Connectez-vous avec des fournisseurs et acheteurs du monde entier.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Acheteurs</h3>
+                        <ul>
+                            <li><a href="suppliers.html">Rechercher des fournisseurs</a></li>
+                            <li><a href="services.html">Demandes de prix</a></li>
+                            <li><a href="products.html">Produits en gros</a></li>
+                            <li><a href="services.html">Vérification fournisseurs</a></li>
+                            <li><a href="services.html">Services logistiques</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Fournisseurs</h3>
+                        <ul>
+                            <li><a href="register.html?type=supplier">Créer un compte fournisseur</a></li>
+                            <li><a href="services.html">Produits à vendre</a></li>
+                            <li><a href="services.html">Publicité sur TradePro</a></li>
+                            <li><a href="services.html">Protection des vendeurs</a></li>
+                            <li><a href="services.html">Ressources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>À propos</h3>
+                        <ul>
+                            <li><a href="about.html">À propos de nous</a></li>
+                            <li><a href="about.html">Carrières</a></li>
+                            <li><a href="about.html">Presse & Médias</a></li>
+                            <li><a href="about.html">Blog</a></li>
+                            <li><a href="contact.html">Contactez-nous</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Aide & Support</h3>
+                        <ul>
+                            <li><a href="services.html">Centre d'aide</a></li>
+                            <li><a href="services.html">Services de transaction</a></li>
+                            <li><a href="services.html">Règles de la communauté</a></li>
+                            <li><a href="services.html">Signalement d'abus</a></li>
+                            <li><a href="services.html">Politique de confidentialité</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2023 EthnicGeneration. Tous droits réservés.</p>
+                    <div class="footer-links">
+                        <a href="#">Conditions d'utilisation</a>
+                        <a href="#">Politique de confidentialité</a>
+                        <a href="#">Plan du site</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/product-details.js"></script>
+</body>
+</html>

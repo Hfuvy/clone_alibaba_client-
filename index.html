@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradePro - Plateforme B2B Mondiale</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="TradePro Logo" class="logo-img">
+                    <span class="logo-text">Ethnic<span class="logo-highlight">Generation</span></span>
+                </a>
+                
+                <div class="search-bar">
+                    <div class="search-category">
+                        <select id="category-select">
+                            <option>Toutes catégories</option>
+                            <option>Électronique</option>
+                            <option>Vêtements</option>
+                            <option>Machinerie</option>
+                            <option>Matériaux de construction</option>
+                            <option>Produits chimiques</option>
+                            <option>Produits alimentaires</option>
+                        </select>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <input type="text" placeholder="Rechercher des produits, fournisseurs, catégories...">
+                    <button class="search-btn"><i class="fas fa-search"></i> Rechercher</button>
+                </div>
+                
+                <div class="nav-links">
+                    <div class="nav-item">
+                        <a href="#"><i class="fas fa-language"></i> FR</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="#"><i class="fas fa-question-circle"></i> Aide</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="login.html"><i class="fas fa-user"></i> Connexion</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="register.html" class="btn-register">S'inscrire</a>
+                    </div>
+                    <div class="nav-item cart-icon">
+                        <a href="cart.html"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Menu catégories -->
+            <div class="categories-menu">
+                <div class="container">
+                    <a href="products.html?category=electronics" class="category-link"><i class="fas fa-mobile-alt"></i> Électronique</a>
+                    <a href="products.html?category=clothing" class="category-link"><i class="fas fa-tshirt"></i> Vêtements & Textiles</a>
+                    <a href="products.html?category=machinery" class="category-link"><i class="fas fa-industry"></i> Machinerie</a>
+                    <a href="products.html?category=home" class="category-link"><i class="fas fa-home"></i> Maison & Jardin</a>
+                    <a href="products.html?category=automotive" class="category-link"><i class="fas fa-car"></i> Automobile</a>
+                    <a href="products.html?category=health" class="category-link"><i class="fas fa-heartbeat"></i> Santé & Beauté</a>
+                    <a href="products.html?category=food" class="category-link"><i class="fas fa-utensils"></i> Produits alimentaires</a>
+                    <a href="categories.html" class="category-link"><i class="fas fa-box"></i> Voir plus</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <h3>Menu</h3>
+            <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+            <a href="products.html"><i class="fas fa-box"></i> Produits</a>
+            <a href="suppliers.html"><i class="fas fa-industry"></i> Fournisseurs</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Catégories</a>
+            <a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a>
+            <a href="login.html"><i class="fas fa-user"></i> Connexion</a>
+            <a href="register.html"><i class="fas fa-user-plus"></i> Inscription</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Panier</a>
+        </div>
+    </div>
+
+    <!-- Contenu principal -->
+    <main class="main-content">
+        <!-- Bannière hero -->
+        <section class="hero-section">
+            <div class="hero-slider">
+                <div class="slide active">
+                    <div class="slide-content">
+                        <h1>Connectez-vous avec des fournisseurs mondiaux</h1>
+                        <p>Trouvez des produits de qualité à des prix compétitifs pour votre entreprise</p>
+                        <a href="register.html" class="btn-hero">Commencer gratuitement</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Commerce mondial">
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <h1>Produits de qualité pour votre entreprise</h1>
+                        <p>Plus de 10 millions de produits disponibles en gros et au détail</p>
+                        <a href="products.html" class="btn-hero">Voir les produits</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Produits en gros">
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <h1>Assurance qualité et livraison garantie</h1>
+                        <p>Notre plateforme assure la sécurité de vos transactions</p>
+                        <a href="services.html" class="btn-hero">Nos services</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Assurance qualité">
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Catégories -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Catégories populaires</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Électronique</h3>
+                        <p>Téléphones, ordinateurs, accessoires</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3>Vêtements</h3>
+                        <p>Mode homme, femme, enfants</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Machinerie</h3>
+                        <p>Équipements industriels</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Maison & Jardin</h3>
+                        <p>Meubles, décoration, extérieur</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Automobile</h3>
+                        <p>Pièces et accessoires</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Santé & Beauté</h3>
+                        <p>Produits cosmétiques, bien-être</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produits en vedette -->
+        <section class="featured-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Produits en vedette</h2>
+                    <a href="products.html" class="view-all">Voir tout <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="products-grid" id="featured-products">
+                    <!-- Les produits seront générés par JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Pourquoi nous choisir -->
+        <section class="why-us-section">
+            <div class="container">
+                <h2 class="section-title">Pourquoi choisir TradePro?</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Transaction sécurisée</h3>
+                        <p>Paiements protégés et garantie de remboursement</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3>Fournisseurs mondiaux</h3>
+                        <p>Accès à des fournisseurs vérifiés dans 150+ pays</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Livraison fiable</h3>
+                        <p>Suivi en temps réel et livraison garantie</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Support 24/7</h3>
+                        <p>Assistance multilingue disponible à tout moment</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section fournisseurs -->
+        <section class="suppliers-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Fournisseurs vérifiés</h2>
+                    <a href="suppliers.html" class="view-all">Tous les fournisseurs <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="suppliers-grid" id="featured-suppliers">
+                    <!-- Les fournisseurs seront générés par JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="logo">
+                            <img src="assets/images/logo.jpg" alt="TradePro Logo" class="logo-img">
+                            <span class="logo-text">Ethnic<span class="logo-highlight">Generation</span></span>
+                        </div>
+                        <p>Plateforme B2B leader pour le commerce mondial. Connectez-vous avec des fournisseurs et acheteurs du monde entier.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Acheteurs</h3>
+                        <ul>
+                            <li><a href="suppliers.html">Rechercher des fournisseurs</a></li>
+                            <li><a href="services.html">Demandes de prix</a></li>
+                            <li><a href="products.html">Produits en gros</a></li>
+                            <li><a href="services.html">Vérification fournisseurs</a></li>
+                            <li><a href="services.html">Services logistiques</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Fournisseurs</h3>
+                        <ul>
+                            <li><a href="register.html?type=supplier">Créer un compte fournisseur</a></li>
+                            <li><a href="services.html">Produits à vendre</a></li>
+                            <li><a href="services.html">Publicité sur TradePro</a></li>
+                            <li><a href="services.html">Protection des vendeurs</a></li>
+                            <li><a href="services.html">Ressources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>À propos</h3>
+                        <ul>
+                            <li><a href="about.html">À propos de nous</a></li>
+                            <li><a href="about.html">Carrières</a></li>
+                            <li><a href="about.html">Presse & Médias</a></li>
+                            <li><a href="about.html">Blog</a></li>
+                            <li><a href="contact.html">Contactez-nous</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Aide & Support</h3>
+                        <ul>
+                            <li><a href="services.html">Centre d'aide</a></li>
+                            <li><a href="services.html">Services de transaction</a></li>
+                            <li><a href="services.html">Règles de la communauté</a></li>
+                            <li><a href="services.html">Signalement d'abus</a></li>
+                            <li><a href="services.html">Politique de confidentialité</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2023 TradePro. Tous droits réservés.</p>
+                    <div class="footer-links">
+                        <a href="#">Conditions d'utilisation</a>
+                        <a href="#">Politique de confidentialité</a>
+                        <a href="#">Plan du site</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/index.js"></script>
+    <script src="assets/js/common.js"></script>
+</body>
+</html>

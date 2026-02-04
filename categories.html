@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toutes les catégories - EthnicGeneration</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="TradePro Logo" class="logo-img">
+                    <span class="logo-text">Trade<span class="logo-highlight">Pro</span></span>
+                </a>
+                
+                <div class="search-bar">
+                    <div class="search-category">
+                        <select id="category-select">
+                            <option>Toutes catégories</option>
+                            <option>Électronique</option>
+                            <option>Vêtements</option>
+                            <option>Machinerie</option>
+                            <option>Matériaux de construction</option>
+                            <option>Produits chimiques</option>
+                            <option>Produits alimentaires</option>
+                        </select>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <input type="text" placeholder="Rechercher des produits, fournisseurs, catégories...">
+                    <button class="search-btn"><i class="fas fa-search"></i> Rechercher</button>
+                </div>
+                
+                <div class="nav-links">
+                    <div class="nav-item">
+                        <a href="#"><i class="fas fa-language"></i> FR</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="#"><i class="fas fa-question-circle"></i> Aide</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="login.html"><i class="fas fa-user"></i> Connexion</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="register.html" class="btn-register">S'inscrire</a>
+                    </div>
+                    <div class="nav-item cart-icon">
+                        <a href="cart.html"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Menu catégories -->
+            <div class="categories-menu">
+                <div class="container">
+                    <a href="products.html?category=electronics" class="category-link"><i class="fas fa-mobile-alt"></i> Électronique</a>
+                    <a href="products.html?category=clothing" class="category-link"><i class="fas fa-tshirt"></i> Vêtements & Textiles</a>
+                    <a href="products.html?category=machinery" class="category-link"><i class="fas fa-industry"></i> Machinerie</a>
+                    <a href="products.html?category=home" class="category-link"><i class="fas fa-home"></i> Maison & Jardin</a>
+                    <a href="products.html?category=automotive" class="category-link"><i class="fas fa-car"></i> Automobile</a>
+                    <a href="products.html?category=health" class="category-link"><i class="fas fa-heartbeat"></i> Santé & Beauté</a>
+                    <a href="products.html?category=food" class="category-link"><i class="fas fa-utensils"></i> Produits alimentaires</a>
+                    <a href="categories.html" class="category-link"><i class="fas fa-box"></i> Voir plus</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <h3>Menu</h3>
+            <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+            <a href="products.html"><i class="fas fa-box"></i> Produits</a>
+            <a href="suppliers.html"><i class="fas fa-industry"></i> Fournisseurs</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Catégories</a>
+            <a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a>
+            <a href="login.html"><i class="fas fa-user"></i> Connexion</a>
+            <a href="register.html"><i class="fas fa-user-plus"></i> Inscription</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Panier</a>
+        </div>
+    </div>
+
+    <!-- Contenu principal -->
+    <main class="main-content categories-page">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Toutes les catégories</h1>
+                <p class="page-subtitle">Parcourez nos catégories de produits</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="categories-grid-page" id="categories-grid">
+                <!-- Catégories générées par JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="logo">
+                            <img src="assets/images/logo.jpg" alt="EthnicGeneration Logo" class="logo-img">
+                            <span class="logo-text">Ethnic<span class="logo-highlight">Generation</span></span>
+                        </div>
+                        <p>Plateforme B2B leader pour le commerce mondial. Connectez-vous avec des fournisseurs et acheteurs du monde entier.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Acheteurs</h3>
+                        <ul>
+                            <li><a href="suppliers.html">Rechercher des fournisseurs</a></li>
+                            <li><a href="services.html">Demandes de prix</a></li>
+                            <li><a href="products.html">Produits en gros</a></li>
+                            <li><a href="services.html">Vérification fournisseurs</a></li>
+                            <li><a href="services.html">Services logistiques</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Fournisseurs</h3>
+                        <ul>
+                            <li><a href="register.html?type=supplier">Créer un compte fournisseur</a></li>
+                            <li><a href="services.html">Produits à vendre</a></li>
+                            <li><a href="services.html">Publicité sur TradePro</a></li>
+                            <li><a href="services.html">Protection des vendeurs</a></li>
+                            <li><a href="services.html">Ressources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>À propos</h3>
+                        <ul>
+                            <li><a href="about.html">À propos de nous</a></li>
+                            <li><a href="about.html">Carrières</a></li>
+                            <li><a href="about.html">Presse & Médias</a></li>
+                            <li><a href="about.html">Blog</a></li>
+                            <li><a href="contact.html">Contactez-nous</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Aide & Support</h3>
+                        <ul>
+                            <li><a href="services.html">Centre d'aide</a></li>
+                            <li><a href="services.html">Services de transaction</a></li>
+                            <li><a href="services.html">Règles de la communauté</a></li>
+                            <li><a href="services.html">Signalement d'abus</a></li>
+                            <li><a href="services.html">Politique de confidentialité</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2023 EthnicGeneration. Tous droits réservés.</p>
+                    <div class="footer-links">
+                        <a href="#">Conditions d'utilisation</a>
+                        <a href="#">Politique de confidentialité</a>
+                        <a href="#">Plan du site</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/categories.js"></script>
+</body>
+</html>
